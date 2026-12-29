@@ -8,7 +8,7 @@
 
 A one-sentence excuse from the keys themselves: they locked themselves in on purpose, because life outside means being sat on in your jeans, used to rip open delivery boxes, and then blamed for scratching your phone. The entry is exactly 145 characters, in a single sentence.
 
-Judging fit: every grievance is one only real keys could carry — crushed in a back pocket all day, conscripted as a parcel opener, and finally accused of damaging the phone they were stuffed against. The sat-on, used, blamed escalation lands the joke in one line, in the keys' own first-person voice.
+Judging fit: every grievance is one only real keys could carry — crushed in a back pocket all day, conscripted as a parcel opener, and finally accused of damaging the phone they were stuffed against. The sat-on, used, blamed escalation lands the joke in one line, in the keys' own first-person voice. The keys openly confess the lockout was deliberate — not an accident, but a small act of revenge and rest.
 
 ## Run
 

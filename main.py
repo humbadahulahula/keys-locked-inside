@@ -9,6 +9,7 @@ import os
 # three-part grievance only keys could file — sat on in a jeans pocket, used
 # as a box opener for deliveries, then blamed for scratching the phone they
 # were forced to rub against. Locking themselves inside is their day off.
+# Escalation: sat on (discomfort) → rip open (misuse) → blamed (injustice).
 # One sentence throughout.
 ENTRY = (
     "We locked ourselves in because we're tired of being sat on in your jeans, "
